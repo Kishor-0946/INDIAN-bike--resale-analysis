@@ -41,3 +41,22 @@ It includes information about bike specifications, pricing, ownership history, l
 - Total Columns: 15
 - Database: MySQL
 - Table Name: `bike_sales_india`
+
+
+ 3. Business Questions
+
+The following business questions were explored using SQL:
+
+1. Brand Analysis: Which bike brands have the highest number of listings in the dataset?
+
+2. Geographical Analysis: Which states have the highest and lowest number of bike listings?
+
+3. Brand Value Retention: Which bike brands retain the highest percentage of their original price in the resale market?
+
+4. Depreciation Analysis: Do older bikes experience a higher percentage of depreciation compared to newer bikes?
+
+5. Ownership Analysis: How does the average resale price vary across different owner types?
+
+6. Engine Capacity Analysis: How does engine capacity relate to the average resale price of bikes?
+
+7. City Tier Analysis: How does the average resale price vary across different city tiers?
