@@ -60,3 +60,18 @@ The following business questions were explored using SQL:
 6. Engine Capacity Analysis: How does engine capacity relate to the average resale price of bikes?
 
 7. City Tier Analysis: How does the average resale price vary across different city tiers?
+
+## 4. SQL Skills and Techniques Used
+
+The following SQL concepts and functions were used to analyse the dataset:
+
+| SQL Concept | Purpose |
+
+| SELECT : Retrieve specific columns from the dataset 
+| COUNT() : Count the number of bike listings 
+| GROUP BY :Group records based on brands, states and other categories 
+| ORDER BY : Sort results in ascending or descending order 
+| AVG() : Calculate average resale prices 
+| ROUND() : Round numerical results to two decimal places 
+| Aggregate Functions : Summarise data and identify patterns 
+| Calculated Columns : Calculate depreciation and price retention percentages 
