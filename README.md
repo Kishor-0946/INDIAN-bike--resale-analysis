@@ -8,3 +8,36 @@ The objective is to explore bike listings, resale prices, depreciation patterns,
 Using SQL queries and data analysis techniques, this project aims to identify patterns, compare market segments, and generate meaningful business insights from the dataset.
 
 Tools Used: MySQL, MySQL Workbench, GitHub
+
+2.## 2. Dataset Description
+
+The dataset contains 10,000 records representing bike listings in the Indian resale market.
+
+It includes information about bike specifications, pricing, ownership history, location, and resale values.
+
+### Dataset Columns
+
+| Column Name | Description |
+|---|---|
+| State | State where the bike is listed |
+| Avg Daily Distance (km) | Average distance travelled per day |
+| Brand | Manufacturer or brand of the bike |
+| Model | Bike model name |
+| Price (INR) | Original price of the bike |
+| Year of Manufacture | Year the bike was manufactured |
+| Engine Capacity (cc) | Engine capacity in cubic centimetres |
+| Fuel Type | Type of fuel used |
+| Mileage (km/l) | Fuel efficiency of the bike |
+| Owner Type | Number of previous owners |
+| Registration Year | Year the bike was registered |
+| Insurance Status | Insurance validity or status |
+| Seller Type | Category of the seller |
+| Resale Price (INR) | Current resale price of the bike |
+| City Tier | Classification of the city |
+
+### Dataset Summary
+
+- Total Records: 10,000
+- Total Columns: 15
+- Database: MySQL
+- Table Name: `bike_sales_india`
